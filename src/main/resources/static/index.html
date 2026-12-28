@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vidya · On-device Curriculum Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">V</div>
+    <div>
+      <div class="title">Vidya</div>
+      <div class="subtitle">On-device assistant for the AICTE B.Tech AI &amp; DS curriculum</div>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button class="tab active" data-tab="ask">Ask</button>
+    <button class="tab" data-tab="eval">Evaluation</button>
+  </nav>
+  <div class="badge offline" title="The model, the embeddings, the index and the speech recogniser all run on this laptop">
+    <span class="dot"></span> 100% on-device · nothing leaves this laptop
+  </div>
+</header>
+
+<div id="banner" class="banner hidden"></div>
+
+<main>
+  <!-- ASK -->
+  <section id="tab-ask" class="tab-panel active">
+    <div class="ask-layout">
+      <div class="chat-col">
+        <div class="controls">
+          <label>Model <select id="model"></select></label>
+          <label>Retrieval
+            <select id="mode">
+              <option value="HYBRID">Hybrid (BM25 + vectors)</option>
+              <option value="VECTOR">Vector only</option>
+              <option value="BM25">Keyword (BM25) only</option>
+            </select>
+          </label>
+          <span id="docinfo" class="muted"></span>
+        </div>
+
+        <div id="chat" class="chat">
+          <div class="welcome">
+            <h2>Ask anything about the curriculum</h2>
+            <p>Every answer comes with the exact page it was taken from. If the answer is not in the document, Vidya says so instead of guessing.</p>
+            <div class="chips">
+              <button class="chip">How many total credits does the program have?</button>
+              <button class="chip">When is Summer Internship I done and for how long?</button>
+              <button class="chip">Which ensemble methods are taught in Machine Learning?</button>
+              <button class="chip">What is the annual tuition fee?</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="ask-form" class="composer">
+          <button type="button" id="mic" class="mic" title="Speak your question (offline speech recognition)">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+          </button>
+          <input id="question" autocomplete="off" maxlength="1000" placeholder="Type or speak a question…">
+          <button id="send" type="submit" class="primary">Ask</button>
+        </form>
+        <div id="mic-status" class="mic-status muted"></div>
+      </div>
+
+      <aside class="sources-col">
+        <div class="sources-head">
+          <h3>Sources</h3>
+          <span class="muted small">Passages the model was allowed to read</span>
+        </div>
+        <div id="sources" class="sources"><p class="muted">Ask a question to see the pages used.</p></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- EVAL -->
+  <section id="tab-eval" class="tab-panel">
+    <div class="card">
+      <h3>Run the 25-question test set</h3>
+      <p class="muted">10 easy, 10 hard and 5 questions whose answer is not in the document. Results are saved to <code>eval-results/</code> as JSON and CSV.</p>
+      <div class="controls">
+        <label>Label <input id="eval-label" placeholder="e.g. baseline-vector"></label>
+        <label>Model <select id="eval-model"></select></label>
+        <label>Retrieval
+          <select id="eval-mode">
+            <option value="HYBRID">Hybrid</option>
+            <option value="VECTOR">Vector only</option>
+            <option value="BM25">BM25 only</option>
+          </select>
+        </label>
+        <button id="eval-run" class="primary">Run evaluation</button>
+      </div>
+      <div id="eval-progress" class="progress hidden"><div class="bar"><div id="eval-bar"></div></div><span id="eval-text" class="muted small"></span></div>
+    </div>
+
+    <div class="card">
+      <h3>All runs</h3>
+      <div id="runs-table" class="table-wrap"><p class="muted">No runs yet.</p></div>
+    </div>
+
+    <div class="card">
+      <h3>Before / after</h3>
+      <div class="controls">
+        <label>Before <select id="cmp-a"></select></label>
+        <label>After <select id="cmp-b"></select></label>
+      </div>
+      <div id="compare" class="table-wrap"></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="pdf-dialog">
+  <div class="dialog-head">
+    <span id="pdf-title"></span>
+    <button id="pdf-close" class="ghost">Close</button>
+  </div>
+  <iframe id="pdf-frame" title="Source document"></iframe>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
