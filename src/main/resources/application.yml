@@ -1,0 +1,42 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: vidya
+  main:
+    banner-mode: off
+  ai:
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      init:
+        pull-model-strategy: never   # setup.sh pulls models explicitly
+      chat:
+        options:
+          model: ${vidya.chat-model}
+          temperature: 0.0
+      embedding:
+        options:
+          model: ${vidya.embedding-model}
+    retry:
+      max-attempts: 2
+
+vidya:
+  document-path: ${VIDYA_DOC:data/aicte-btech-ai-ds-curriculum.pdf}
+  index-dir: data/index
+  chunk-size: 1200
+  chunk-overlap: 200
+  top-k: 5
+  chat-model: ${VIDYA_MODEL:llama3.2:3b}
+  embedding-model: nomic-embed-text
+  retrieval-mode: HYBRID
+  ollama-base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+  vosk-model-path: models/vosk-model-small-en-in-0.4
+  eval-questions-path: eval/questions.json
+  eval-results-dir: eval-results
+
+logging:
+  level:
+    root: WARN
+    com.vidya: INFO
+    org.springframework.boot.web.embedded.tomcat: INFO
