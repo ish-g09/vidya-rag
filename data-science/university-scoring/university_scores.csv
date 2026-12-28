@@ -1,0 +1,26 @@
+rank,name,city,state,type,nirf_engg_rank_2024,naac_grade,has_ai_ds_btech,multi_campus,scale_tier,industry_placement_tier,score_nirf,score_naac,score_ai_ds,score_scale,score_placement,score_multi_campus,total_score,source_url
+1,Vellore Institute of Technology (VIT),Vellore,Tamil Nadu,Deemed,11,A++,Yes,Yes,Large,High,9.95,10.0,10.0,10.0,10.0,10.0,99.88,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+2,SRM Institute of Science and Technology (SRMIST),Chennai,Tamil Nadu,Deemed,13,A++,Yes,Yes,Large,High,9.85,10.0,10.0,10.0,10.0,10.0,99.62,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+3,Amrita Vishwa Vidyapeetham,Coimbatore,Tamil Nadu,Deemed,23,A++,Yes,Yes,Large,High,9.35,10.0,10.0,10.0,10.0,10.0,98.38,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+4,Manipal Academy of Higher Education (MAHE),Manipal,Karnataka,Deemed,50,A++,Yes,Yes,Large,High,8.0,10.0,10.0,10.0,10.0,10.0,95.0,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+5,KL University (KLEF),Vaddeswaram,Andhra Pradesh,Deemed,35,A++,Yes,Yes,Large,Medium,8.75,10.0,10.0,10.0,7.0,10.0,92.38,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+6,Amity University,Noida,Uttar Pradesh,Private,30,A+,Yes,Yes,Large,Medium,9.0,8.5,10.0,10.0,7.0,10.0,90.75,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+7,Chandigarh University,Mohali,Punjab,Private,32,A+,Yes,Yes,Large,Medium,8.9,8.5,10.0,10.0,7.0,10.0,90.5,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+8,BITS Pilani,Pilani,Rajasthan,Deemed,20,A,Yes,Yes,Medium,High,9.5,7.0,10.0,7.0,10.0,10.0,88.25,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+9,Siksha 'O' Anusandhan (SOA),Bhubaneswar,Odisha,Deemed,26,A++,Yes,No,Large,Medium,9.2,10.0,10.0,10.0,7.0,4.0,87.5,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+10,Kalinga Institute of Industrial Technology (KIIT),Bhubaneswar,Odisha,Deemed,38,A++,Yes,No,Large,Medium,8.6,10.0,10.0,10.0,7.0,4.0,86.0,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+11,Lovely Professional University (LPU),Phagwara,Punjab,Private,50,A++,Yes,No,Large,Medium,8.0,10.0,10.0,10.0,7.0,4.0,84.5,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+12,Thapar Institute of Engineering and Technology,Patiala,Punjab,Deemed,28,A+,Yes,No,Medium,High,9.1,8.5,10.0,7.0,10.0,4.0,83.5,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+13,Graphic Era Deemed University,Dehradun,Uttarakhand,Deemed,52,A+,Yes,Yes,Medium,Medium,7.9,8.5,10.0,7.0,7.0,10.0,82.0,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+14,SASTRA Deemed University,Thanjavur,Tamil Nadu,Deemed,37,A++,Yes,No,Medium,Medium,8.65,10.0,10.0,7.0,7.0,4.0,80.12,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+15,NMIMS (MPSTME),Mumbai,Maharashtra,Deemed,125,A++,Yes,Yes,Medium,High,4.25,10.0,10.0,7.0,10.0,10.0,79.62,https://www.nmims.edu
+16,Saveetha Institute (SIMATS),Chennai,Tamil Nadu,Deemed,53,A++,Yes,No,Medium,Medium,7.85,10.0,10.0,7.0,7.0,4.0,78.12,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+17,IIIT Hyderabad,Hyderabad,Telangana,Deemed,47,A++,Yes,No,Small,High,8.15,10.0,10.0,4.0,10.0,4.0,77.38,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+18,PES University,Bengaluru,Karnataka,Private,125,A+,Yes,Yes,Medium,High,4.25,8.5,10.0,7.0,10.0,10.0,77.38,https://www.pes.edu
+19,Chitkara University,Rajpura,Punjab,Private,94,A+,Yes,Yes,Medium,Medium,5.8,8.5,10.0,7.0,7.0,10.0,76.75,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+20,UPES,Dehradun,Uttarakhand,Private,42,A,Yes,No,Medium,Medium,8.4,7.0,10.0,7.0,7.0,4.0,75.0,https://www.nirfindia.org/Rankings/2024/EngineeringRanking.html
+21,Parul University,Vadodara,Gujarat,Private,NA,A++,Yes,No,Large,Low,4.0,10.0,10.0,10.0,4.0,4.0,70.0,https://paruluniversity.ac.in
+22,Galgotias University,Greater Noida,Uttar Pradesh,Private,125,A+,Yes,No,Large,Low,4.25,8.5,10.0,10.0,4.0,4.0,68.38,https://www.galgotiasuniversity.edu.in
+23,Shiv Nadar University,Greater Noida,Uttar Pradesh,Private,NA,A,Yes,No,Small,High,4.0,7.0,10.0,4.0,10.0,4.0,62.5,https://snu.edu.in
+24,Sharda University,Greater Noida,Uttar Pradesh,Private,125,A+,Yes,No,Medium,Low,4.25,8.5,10.0,7.0,4.0,4.0,62.38,https://www.sharda.ac.in
+25,Bennett University,Greater Noida,Uttar Pradesh,Private,175,A+,Yes,No,Small,Medium,1.75,8.5,10.0,4.0,7.0,4.0,54.62,https://www.bennett.edu.in
