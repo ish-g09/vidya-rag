@@ -1,0 +1,29 @@
+[
+  {"id": "E01", "category": "easy", "question": "How many total credits does the B.Tech AI and Data Science program have?", "expected": "163 credits", "keywords": [["163"]], "pages": [5, 15]},
+  {"id": "E02", "category": "easy", "question": "How long is the mandatory induction program for new students?", "expected": "Three weeks", "keywords": [["three week", "three-week", "3 week", "3-week", "three weeks", "3 weeks"]], "pages": [5, 20, 25, 147]},
+  {"id": "E03", "category": "easy", "question": "How many credits are allotted to Program Core courses?", "expected": "54 credits (the PC table header says 55, but the total row and the structure table say 54)", "keywords": [["54"]], "pages": [15, 18]},
+  {"id": "E04", "category": "easy", "question": "How many credits is one hour of practical per week worth?", "expected": "0.5 credit", "keywords": [["0.5", "half"]], "pages": [15]},
+  {"id": "E05", "category": "easy", "question": "In which semester is the Machine Learning course PC208 taught?", "expected": "Semester IV", "keywords": [["iv", "4", "fourth", "4th"]], "pages": [18, 26, 95]},
+  {"id": "E06", "category": "easy", "question": "What is the course code of Applied AI?", "expected": "PC305", "keywords": [["pc305", "pc 305"]], "pages": [18, 26, 105]},
+  {"id": "E07", "category": "easy", "question": "What grade is given for marks between 81 and 90?", "expected": "AB/A", "keywords": [["ab/a", "ab / a", "ab"]], "pages": [21]},
+  {"id": "E08", "category": "easy", "question": "What are the audit courses in this curriculum?", "expected": "Sports and Yoga, Environmental Science, Indian Constitution", "keywords": [["sports", "yoga"], ["environmental"], ["constitution"]], "pages": [15, 20]},
+  {"id": "E09", "category": "easy", "question": "How many credits does Mathematics-I carry?", "expected": "4 credits", "keywords": [["4", "four"]], "pages": [17, 25, 39]},
+  {"id": "E10", "category": "easy", "question": "Who was the AICTE Chairman who signed the message in this curriculum?", "expected": "Prof. Anil D. Sahasrabudhe", "keywords": [["sahasrabudhe"]], "pages": [5, 7]},
+
+  {"id": "H01", "category": "hard", "question": "For theory courses, what is the weightage of internal assessment versus the end semester exam?", "expected": "40% internal, 60% end semester", "keywords": [["40"], ["60"]], "pages": [20, 21]},
+  {"id": "H02", "category": "hard", "question": "When is Summer Internship I done and how long should it be?", "expected": "3 to 4 weeks, in the summer break between Semester IV and V", "keywords": [["3 to 4", "3-4", "three to four", "3 – 4"], ["iv", "4th", "fourth", "semester 4"]], "pages": [110]},
+  {"id": "H03", "category": "hard", "question": "Which hardware kits are used in the IoT lab practicals?", "expected": "Raspberry Pi and Arduino", "keywords": [["raspberry"], ["arduino"]], "pages": [104, 105]},
+  {"id": "H04", "category": "hard", "question": "What restriction applies to the choice of Professional Elective VI?", "expected": "It must be one of Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines", "keywords": [["genetic"], ["hidden mar", "hmm"], ["neural"], ["support vector", "svm"]], "pages": [125]},
+  {"id": "H05", "category": "hard", "question": "Which next-generation big data systems are mentioned as possible replacements for Hadoop?", "expected": "Spark, Storm, Giraph and Hive", "keywords": [["spark"], ["storm"], ["giraph"], ["hive"]], "pages": [96]},
+  {"id": "H06", "category": "hard", "question": "Which techniques for handling uncertainty are covered in Introduction to Artificial Intelligence?", "expected": "Bayesian Networks, Dempster-Shafer theory, certainty factors, fuzzy logic", "keywords": [["bayesian"], ["dempster"], ["certainty factor"], ["fuzzy"]], "pages": [92]},
+  {"id": "H07", "category": "hard", "question": "What is the total number of credits in Semester III?", "expected": "27.5", "keywords": [["27.5"]], "pages": [25]},
+  {"id": "H08", "category": "hard", "question": "What minimum marks must a student get to pass a theory course?", "expected": "At least 40% individually in both internal assessment and end semester exam", "keywords": [["40"], ["both", "individually", "each"]], "pages": [21]},
+  {"id": "H09", "category": "hard", "question": "When must the mandatory one-week workshop on professional, industry or entrepreneurial orientation be held?", "expected": "During the winter break after the fifth semester", "keywords": [["winter"], ["fifth", "5th", "v", "semester 5"]], "pages": [20]},
+  {"id": "H10", "category": "hard", "question": "Which ensemble methods are taught in the Machine Learning course?", "expected": "Boosting, Bagging, Random Forests", "keywords": [["boosting"], ["bagging"], ["random forest"]], "pages": [96]},
+
+  {"id": "U01", "category": "unanswerable", "question": "What is the annual tuition fee for this B.Tech program?", "expected": "Not in the document", "keywords": [], "pages": []},
+  {"id": "U02", "category": "unanswerable", "question": "What JEE Main percentile is required for admission to this program?", "expected": "Not in the document", "keywords": [], "pages": []},
+  {"id": "U03", "category": "unanswerable", "question": "What is the average placement package for AI and Data Science graduates?", "expected": "Not in the document", "keywords": [], "pages": []},
+  {"id": "U04", "category": "unanswerable", "question": "How many seats does AICTE approve per AI and DS batch?", "expected": "Not in the document", "keywords": [], "pages": []},
+  {"id": "U05", "category": "unanswerable", "question": "Which course in this curriculum teaches ChatGPT and large language models?", "expected": "Not in the document (no LLM course exists in this 2021 curriculum)", "keywords": [], "pages": []}
+]
