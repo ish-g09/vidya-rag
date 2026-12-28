@@ -1,23 +1,23 @@
-# 3-Minute Demo & Pitch Script (To a University Vice Chancellor / Enterprise CTO)
+# 3-Minute Demo and Pitch Script (For a University VC or Enterprise CTO)
 
-**0:00 – 0:35 | The Problem (Data Privacy & Cost)**
-> "Every time a student or faculty member pastes an internal syllabus, exam paper, or proprietary SOP into a cloud chatbot, that data leaves your campus—and you pay per token forever. For a university or enterprise, that's a compliance risk and an unpredictable bill."
+**0:00 to 0:35 | The Problem**
+> "Every time a student or faculty member pastes an internal syllabus, exam paper, or university policy into a cloud chatbot, that data leaves your campus, and you pay per token forever. For a university or an enterprise, that is both a privacy risk and an unpredictable recurring cost."
 
-**0:35 – 1:15 | The Solution (Live Demo of Vidya)**
-> "This is **Vidya**—an AI assistant running 100% on this laptop. No internet, no API keys, zero cloud cost.
-> *(Turn off Wi-Fi or point to the '100% on-device' badge).*
-> I've loaded the 157-page AICTE B.Tech AI & Data Science curriculum. Let me ask a question by voice *(click mic, ask: 'Which ensemble methods are taught in Machine Learning?')*—even the speech recognition runs locally.
-> In ~4 seconds, it answers **Boosting, Bagging, Random Forests**, highlights the exact passage, and opens **page 95** of the PDF so anyone can verify it."
+**0:35 to 1:15 | Live Demo of Vidya**
+> "This is Vidya. It is an AI assistant running completely on this laptop: no internet, no API keys, and zero cloud cost.
+> *(Point to the '100% on-device' badge.)*
+> I loaded the 157-page AICTE B.Tech AI and Data Science curriculum into it. Let me ask a question using my voice: *(click mic)* 'Which ensemble methods are taught in Machine Learning?' Even the speech recognition runs locally.
+> In about four seconds, it answers Boosting, Bagging, and Random Forests, highlights the exact passage it used, and opens page 95 of the PDF so anyone can verify it."
 
-**1:15 – 1:55 | Honesty Guardrail (Why It Matters)**
-> "The biggest risk with AI in education is hallucination. Watch what happens when I ask something *not* in the document: *'What is the annual tuition fee?'*
-> Instead of making up a number, it says: **'I could not find this in the curriculum document.'** On our 25-question benchmark, it caught **100% of unanswerable questions** without a single hallucination, using under **2.8 GB of RAM**."
+**1:15 to 1:55 | Why It Does Not Make Things Up**
+> "The biggest worry with AI in education is hallucination. Watch what happens when I ask something that is not in the document: 'What is the annual tuition fee?'
+> Instead of guessing a number, it replies: 'I could not find this in the curriculum document.' Across our 25-question test set, it refused 100% of unanswerable questions without making anything up, while fitting inside 2.8 GB of RAM."
 
-**1:55 – 2:45 | Business Value for Your Campus / Enterprise**
-> "For a university Vice Chancellor or CTO, this means:
-> 1. **Your data never leaves your servers or student laptops**—DPDP-safe by design.
-> 2. **Predictable zero-token cost**—runs on standard 8 GB laptops or a single campus server.
-> 3. **Auditable answers**—every response links back to the exact page number, so faculty and auditors trust it."
+**1:55 to 2:45 | What This Means for Your Campus or Company**
+> "For a Vice Chancellor or a CTO, this gives you three things:
+> First, your data never leaves your laptops or campus servers.
+> Second, there are no per-token API bills. It runs on a standard 8 GB laptop.
+> Third, every answer is auditable because it links straight back to the source page."
 
-**2:45 – 3:00 | Close**
-> "This is the exact architecture behind **Coding Pro's AI-enabled campus** and **Planto.ai's on-device Vani agent**. I'd love to show you how we can pilot this on your own curriculum or internal docs in week one."
+**2:45 to 3:00 | Close**
+> "This is the same on-device approach behind Coding Pro's AI-enabled campus and Planto.ai's Vani voice agent. I would love to help you pilot this on your own documents in week one."
